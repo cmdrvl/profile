@@ -1,8 +1,8 @@
 {
   "schema_version": "1.1.0",
   "tool_name": "profile",
-  "tool_repo": "/Users/zac/Source/cmdrvl/profile",
-  "audit_workspace": "/Users/zac/Source/cmdrvl/profile/agent_ergonomics_audit",
+  "tool_repo": "[workspace]/profile",
+  "audit_workspace": "[workspace]/profile/agent_ergonomics_audit",
   "rubric_version": "<git SHA of references/rubric/SCORING-RUBRIC.md when scoring ran>",
   "passes": [
     {
